@@ -1,0 +1,33 @@
+:root{--bg:#eef1f7;--card:#fff;--text:#1b2230;--muted:#6a7488;--accent:#2563eb;--user:#2563eb;--bot:#eef2fb;--border:#d9dfec}
+:root[data-theme=dark]{--bg:#0e131d;--card:#171e2d;--text:#e5e8f0;--muted:#8b95ab;--accent:#6aa0ff;--user:#2f5fc4;--bot:#202a40;--border:#2a3550}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--text);height:100vh}
+.layout{display:grid;grid-template-columns:280px 1fr;height:100vh;max-width:1100px;margin:auto}
+aside{background:var(--card);border-right:1px solid var(--border);padding:14px;overflow:auto}
+aside h2{font-size:.95rem;margin:0 0 10px}
+.cat{margin-bottom:10px}.cat h3{font-size:.78rem;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);margin:8px 0 4px}
+.cat button{display:block;width:100%;text-align:left;background:none;border:none;color:var(--text);padding:5px 6px;border-radius:6px;font-size:.85rem;cursor:pointer}
+.cat button:hover{background:var(--bot)}
+.chat{display:flex;flex-direction:column;background:var(--card);min-width:0}
+header{display:flex;justify-content:space-between;align-items:center;padding:14px 18px;border-bottom:1px solid var(--border)}
+.muted{color:var(--muted);font-size:.8rem}.hbtns{display:flex;gap:8px}
+.icon{border:1px solid var(--border);background:var(--card);color:var(--text);border-radius:8px;padding:6px 10px;cursor:pointer}
+#log{flex:1;overflow:auto;padding:18px;display:flex;flex-direction:column;gap:12px}
+.row{display:flex;flex-direction:column;max-width:78%}.row.user{align-self:flex-end;align-items:flex-end}.row.bot{align-self:flex-start}
+.bubble{padding:10px 14px;border-radius:16px;line-height:1.45;white-space:pre-wrap}
+.user .bubble{background:var(--user);color:#fff;border-bottom-right-radius:4px}
+.bot .bubble{background:var(--bot);border-bottom-left-radius:4px}
+.bubble .q{font-weight:600;display:block;margin-bottom:4px;font-size:.85rem;color:var(--muted)}
+.fb{display:flex;gap:6px;margin-top:4px;align-items:center}.fb button{border:1px solid var(--border);background:var(--card);color:var(--text);border-radius:99px;padding:2px 10px;cursor:pointer;font-size:.8rem}
+.fb button.done{background:var(--accent);color:#fff;border-color:var(--accent)}
+.conf{font-size:.72rem;color:var(--muted)}
+#chips{display:flex;flex-wrap:wrap;gap:8px;padding:0 18px 8px}
+#chips button{border:1px solid var(--accent);background:none;color:var(--accent);border-radius:99px;padding:6px 12px;cursor:pointer;font-size:.82rem}
+#chips button:hover{background:var(--accent);color:#fff}
+form{display:flex;gap:8px;padding:12px 18px;border-top:1px solid var(--border)}
+input{flex:1;padding:11px 14px;border:1px solid var(--border);border-radius:10px;background:var(--bg);color:var(--text);font-size:1rem}
+.send{background:var(--accent);color:#fff;border:none;border-radius:10px;padding:0 22px;font-weight:600;cursor:pointer}
+.typing span{display:inline-block;width:7px;height:7px;margin:0 2px;background:var(--muted);border-radius:50%;animation:b 1s infinite}
+.typing span:nth-child(2){animation-delay:.15s}.typing span:nth-child(3){animation-delay:.3s}
+@keyframes b{0%,60%,100%{transform:translateY(0)}30%{transform:translateY(-5px)}}
+@media(max-width:760px){.layout{grid-template-columns:1fr}aside{display:none}.row{max-width:92%}}

@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ShopEase FAQ Assistant</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<div class="layout">
+  <aside id="sidebar" aria-label="Browse FAQs">
+    <h2>Browse topics</h2>
+    <div id="topics"></div>
+  </aside>
+  <section class="chat">
+    <header>
+      <div><strong>ShopEase Assistant</strong><div class="muted">Ask about orders, shipping, returns, payments...</div></div>
+      <div class="hbtns">
+        <button id="resetBtn" class="icon" title="New conversation" aria-label="New conversation">&#8635;</button>
+        <button id="themeBtn" class="icon" title="Dark mode" aria-label="Toggle dark mode">&#9680;</button>
+      </div>
+    </header>
+    <div id="log" role="log" aria-live="polite"></div>
+    <div id="chips"></div>
+    <form id="form" autocomplete="off">
+      <input id="msg" type="text" maxlength="500" placeholder="Type your question..." aria-label="Your question" autofocus>
+      <button type="submit" class="send">Send</button>
+    </form>
+  </section>
+</div>
+<script src="/static/app.js"></script>
+</body>
+</html>

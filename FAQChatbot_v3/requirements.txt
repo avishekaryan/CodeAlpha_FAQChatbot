@@ -1,0 +1,5 @@
+nltk
+scikit-learn
+numpy
+flask>=3.0
+pytest
