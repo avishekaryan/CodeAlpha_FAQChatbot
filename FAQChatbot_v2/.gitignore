@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+tasks.json
+stats.json
+contacts.db
+history.json
+unanswered.txt
+*.pt
